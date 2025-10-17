@@ -1,0 +1,22 @@
+[
+  {
+    "ean": "3600523709707",
+    "name": "CeraVe Hydrating Cleanser 236 ml",
+    "brand": "CeraVe",
+    "category": "Skincare",
+    "sizeValue": 236,
+    "sizeUnit": "ml",
+    "paoMonths": 12,
+    "imageURL": "https://images.example.com/cerave-cleanser-236.jpg"
+  },
+  {
+    "ean": "3600531655812",
+    "name": "Maybelline Lash Sensational Sky High 9.5 ml",
+    "brand": "Maybelline",
+    "category": "Makeup",
+    "sizeValue": 9.5,
+    "sizeUnit": "ml",
+    "paoMonths": 6,
+    "imageURL": "https://images.example.com/maybelline-skyhigh-9-5.jpg"
+  }
+]
